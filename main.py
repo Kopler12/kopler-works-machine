@@ -2,6 +2,8 @@
 
 import os
 
+# Revisi kecil: dalih klasik ini tetap lahir dari jam demo yang kejam.
+
 ENTRY = (
     "— because I tested it once at 3:47am, as admin, on yesterday's cache, "
     "with DEBUG=true; then the CEO clicked Pay twice at the 9am demo, in UTC-5."
